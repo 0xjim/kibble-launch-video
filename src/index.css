@@ -1,1 +1,6 @@
-@import "tailwindcss";
+/* Base reset - Tailwind removed to fix Remotion Studio compatibility */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
